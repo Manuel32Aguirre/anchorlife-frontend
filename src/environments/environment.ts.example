@@ -1,0 +1,8 @@
+// Archivo de ejemplo para AnchorLife
+// Renombra este archivo a 'environment.ts' y 'environment.development.ts' 
+// y coloca tus valores reales.
+
+export const environment = {
+  production: false,
+  apiUrl: 'http://localhost:8080' // O 'http://TU_IP:PORT' si estás usando una IP local
+};
